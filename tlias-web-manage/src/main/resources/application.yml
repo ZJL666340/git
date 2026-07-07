@@ -1,0 +1,19 @@
+spring:
+ application:
+   name: tlias-web-manage
+ datasource:
+   url: jdbc:mysql://localhost:3306/tlias
+   driver-class-name: com.mysql.cj.jdbc.Driver
+   username: root
+   password: '041013'
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+logging:
+  level:
+    com.jinjiang.tliaswebmanage.mapper: DEBUG
+
+
